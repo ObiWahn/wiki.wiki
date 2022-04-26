@@ -1,3 +1,3 @@
 ### Welcome to the wiki :)
 
-[second](https://github.com/ObiWahn/wiki/wiki/second)
+[link to second page](https://github.com/ObiWahn/wiki/wiki/second)
